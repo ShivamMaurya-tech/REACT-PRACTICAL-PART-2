@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main-section {
+  text-align: center;
+  display: grid;
+  gap: 20px;
+  place-items: center;
+  border: 2px solid #333;
+  padding: 30px;
+  margin: 30px auto;
+  max-width: 600px;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.section-Accordian {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  list-style: none;
+  /* border: 2px solid black; */
+}
+
+.show-btn {
+  background-color: #e74c3c;
+  display: float;
+  float: right;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.active-btn:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+p {
+  font-size: 30px;
+  padding: 10px;
+}
